@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KSU Mailer</title>
+  <link rel="stylesheet" href="/Components/styles.css">
+</head>
+<body>
+
+<div class="container">
+
+  <header class="header">
+    <div>
+      <h1 class="title">KSU Mailer</h1>
+      <p class="subtitle">Мінімальний веб-інтерфейс для розсилок</p>
+    </div>
+    <span id="badge" class="badge">idle</span>
+  </header>
+
+  <div class="card">
+    <div class="meta">
+      <div class="item">
+        <div class="label">Контакты</div>
+        <div class="value">contacts.csv</div>
+      </div>
+      <div class="item">
+        <div class="label">Шаблон</div>
+        <div class="value">template.html</div>
+      </div>
+      <div class="item">
+        <div class="label">Лог</div>
+        <div class="value">log.txt</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <label class="label" for="subject">Тема письма</label>
+    <input id="subject" class="input" placeholder="Новини ХДУ / Newsletter" />
+
+    <label class="label" for="html">HTML / Текст письма</label>
+    <textarea id="html" class="textarea" rows="10"
+              placeholder="Вставь сюда HTML или обычный текст..."></textarea>
+
+    <div class="actions">
+      <button id="sendBtn" class="btn">Запустить рассылку</button>
+      <button id="loadTplBtn" class="btn btn-dark">Загрузить шаблон</button>
+      <button id="clearBtn" class="btn btn-gray">Очистить</button>
+      <span id="status" class="status"></span>
+    </div>
+  </div>
+
+</div>
+
+<script src="/Components/ui.js"></script>
+</body>
+</html>
+
